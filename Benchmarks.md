@@ -1,1 +1,0 @@
-[Counter](https://github.com/PrometheusClientNet/Prometheus.Client/wiki/Counter-benchmarks)
